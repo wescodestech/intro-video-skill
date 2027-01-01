@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+frames/
+preview/
+qa/
+out/
+*.mp4
+audio/*.wav
+audio/flow/*.wav
+audio/flow/*.mp3
+.venv/
+/tmp/

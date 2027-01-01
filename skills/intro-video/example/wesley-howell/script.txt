@@ -1,0 +1,17 @@
+I build systems that have to hold.
+
+I'm Wesley Howell. Lead software engineer, with thirteen years shipping production platforms from the car dashboard to enterprise AI.
+
+At Garmin I built automotive security and navigation for Honda, BMW, Chrysler, and Ford, software millions of drivers never see because it just works.
+
+At CivicPlus I scaled PCI payments through five hundred percent growth and shipped the React library that doubled delivery speed.
+
+Now at T-Mobile I own the product catalog. Originally built on IBM Product Master, this solution could not advance with growing business needs. Scheduling changes were a challenge, so launches ran at midnight. I led the twenty twenty-six cutover off that end-of-life platform with zero business disruption.
+
+T-Catalog replaced midnight launches with one governed place to approve and publish on a schedule, with a full audit trail. In production, products are now handled across more than thirty channels, a modern Java Spring Boot cloud architecture, and AI enabled from the ground up. Delivering AI backed audit, reconciliation, and catalog configuration workflows.
+
+I still write the code, I set the architecture, the AI direction and delivery. I mentor the team, and see solutions delivered from ideas through production deployment.
+
+Durable systems. Disciplined engineering. Real impact -- That is what drives me.
+
+If you need a technical owner who can modernize the platform and ship it, let's talk at wes codes dot tech.
